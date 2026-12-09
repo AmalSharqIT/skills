@@ -17,12 +17,6 @@ Act like a senior designer with a strong point of view — not someone assemblin
 - **Multiple directions must be tangibly different** — distinct visual personalities, not theme swaps.
 - For vague "show me something nice" prompts, pick one simple deliverable and execute it exceptionally well.
 
-## Tweak panel
-
-- When building a new project or feature, always add a floating **Tweak panel** docked at the bottom-right.
-- It lets the user toggle variations of the design relevant to the context — e.g. Spacing: Compact / Relaxed, Content: Card / Flush, and similar axes that matter for what's being built.
-- Choose toggles based on the real design decisions in play; don't ship a fixed list. Each option must be tangibly different, not a cosmetic tweak.
-
 ## Typography
 
 - Avoid text ≤12px except in dense productivity UIs or all-caps stylistic labels. Below 16px, bias to higher contrast.
